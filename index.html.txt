@@ -1,0 +1,1324 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PONICH — Car Dealership Tycoon в Roblox | Видео, Trade Chat и Соцсети</title>
+  <meta name="description" content="Официальный сайт YouTube-блогера Ponich (@ponichh): всё про Car Dealership Tycoon в Roblox — мифы, редкие лимитки, гайды, Trade Chat @CdtTrades, гаранты @CdtGarants и соцсети." />
+
+  <!-- Google Fonts: Unbounded для заголовков и Inter для основного текста -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Unbounded:wght@600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            void: '#05080A',
+            surface: '#090D10',
+            surfaceLight: '#0E151A',
+            aqua: '#06B6D4',
+            tealGlow: '#14B8A6',
+            cyanBright: '#22D3EE',
+          },
+          fontFamily: {
+            display: ['Unbounded', 'sans-serif'],
+            sans: ['Inter', 'sans-serif'],
+          },
+          boxShadow: {
+            'cyan-glow': '0 0 30px -4px rgba(6, 182, 212, 0.55)',
+            'teal-glow': '0 0 36px -6px rgba(20, 184, 166, 0.45)',
+            'glass': '0 22px 54px -16px rgba(0, 0, 0, 0.85)',
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Lucide Icons via CDN -->
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+
+  <style>
+    :root {
+      color-scheme: dark;
+    }
+
+    body {
+      background-color: #05080A;
+      color: #F0FDFA;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Тонкая техно-сетка на фоне */
+    .bg-grid-pattern {
+      background-image:
+        linear-gradient(to right, rgba(34, 211, 238, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(34, 211, 238, 0.04) 1px, transparent 1px);
+      background-size: 48px 48px;
+    }
+
+    /* Тёмное стекло с тонкой бирюзовой обводкой */
+    .glass-card {
+      background: linear-gradient(155deg, rgba(14, 24, 30, 0.82) 0%, rgba(9, 13, 16, 0.72) 100%);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(34, 211, 238, 0.16);
+    }
+
+    .glass-card-hover {
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+                  border-color 0.28s ease,
+                  box-shadow 0.28s ease,
+                  background 0.28s ease;
+    }
+
+    .glass-card-hover:hover {
+      transform: translateY(-4px);
+      border-color: rgba(34, 211, 238, 0.48);
+      box-shadow: 0 22px 48px -16px rgba(6, 182, 212, 0.26), 0 0 0 1px rgba(20, 184, 166, 0.22);
+    }
+
+    /* Бирюзово-циановый градиентный текст */
+    .text-gradient {
+      background: linear-gradient(105deg, #22D3EE 0%, #06B6D4 48%, #14B8A6 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    /* Главная бирюзовая кнопка */
+    .btn-cyan {
+      background: linear-gradient(100deg, #06B6D4 0%, #14B8A6 52%, #22D3EE 100%);
+      background-size: 160% 160%;
+      color: #031014;
+      transition: background-position 0.35s ease, transform 0.2s ease, box-shadow 0.25s ease;
+    }
+
+    .btn-cyan:hover {
+      background-position: 100% 0%;
+      transform: translateY(-1px);
+      box-shadow: 0 0 34px -4px rgba(34, 211, 238, 0.65);
+    }
+
+    .btn-cyan:active {
+      transform: translateY(0);
+    }
+
+    /* Плавная анимация фоновых орбов */
+    @keyframes floatSlow {
+      0%, 100% { transform: translate(0, 0) scale(1); }
+      50% { transform: translate(20px, -18px) scale(1.06); }
+    }
+
+    .orb-animate {
+      animation: floatSlow 11s ease-in-out infinite;
+    }
+
+    .orb-animate-delayed {
+      animation: floatSlow 14s ease-in-out infinite reverse;
+    }
+
+    /* Кастомный скроллбар */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #05080A;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #13252D;
+      border-radius: 999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #06B6D4;
+    }
+  </style>
+</head>
+<body id="top" class="bg-void text-slate-100 antialiased selection:bg-cyanBright/30 selection:text-white">
+
+  <!-- Фоновые бирюзовые и циановые свечения -->
+  <div class="pointer-events-none fixed inset-0 -z-10 overflow-hidden" aria-hidden="true">
+    <div class="bg-grid-pattern absolute inset-0 opacity-80"></div>
+    <div class="orb-animate absolute -top-36 -left-24 h-[440px] w-[440px] rounded-full bg-aqua/20 blur-[140px]"></div>
+    <div class="orb-animate-delayed absolute top-1/4 -right-28 h-[480px] w-[480px] rounded-full bg-tealGlow/20 blur-[150px]"></div>
+    <div class="absolute bottom-0 left-1/3 h-[380px] w-[380px] rounded-full bg-cyanBright/15 blur-[150px]"></div>
+  </div>
+
+  <!-- =====================================================================
+       1. ШАПКА (NAVBAR)
+       ===================================================================== -->
+  <header id="navbar" class="fixed top-0 inset-x-0 z-50 transition-all duration-300 border-b border-transparent">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+      <div class="flex h-16 sm:h-20 items-center justify-between gap-4">
+        <!-- Логотип -->
+        <a href="#top" class="group flex items-center gap-2.5 focus:outline-none">
+          <span class="relative flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-cyanBright to-tealGlow shadow-cyan-glow transition-transform duration-300 group-hover:scale-105">
+            <i data-lucide="car-front" class="h-5 w-5 text-void stroke-[2.4]"></i>
+          </span>
+          <span class="font-display text-lg sm:text-xl font-extrabold tracking-tight text-white">
+            PONICH<span class="text-cyanBright">.</span>
+          </span>
+        </a>
+
+        <!-- Навигация для десктопа (без FAQ, с ссылкой на Trade Chat и Гарантов) -->
+        <nav class="hidden md:flex items-center gap-1 rounded-full bg-surface/80 px-2 py-1.5 border border-cyanBright/15 backdrop-blur-md" aria-label="Основная навигация">
+          <a href="#about" class="rounded-full px-4 py-1.5 text-sm font-medium text-slate-300 transition hover:bg-cyanBright/10 hover:text-cyanBright">О канале</a>
+          <a href="#videos" class="rounded-full px-4 py-1.5 text-sm font-medium text-slate-300 transition hover:bg-cyanBright/10 hover:text-cyanBright">Популярные видео</a>
+          <a href="#trade" class="rounded-full px-4 py-1.5 text-sm font-medium text-slate-300 transition hover:bg-cyanBright/10 hover:text-cyanBright">Trade Chat и Гаранты</a>
+          <a href="#socials" class="rounded-full px-4 py-1.5 text-sm font-medium text-slate-300 transition hover:bg-cyanBright/10 hover:text-cyanBright">Соцсети</a>
+        </nav>
+
+        <!-- Правая часть: Кнопка «Подписаться» + мобильный бургер -->
+        <div class="flex items-center gap-3">
+          <a
+            href="https://www.youtube.com/@ponichh"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-cyan inline-flex items-center gap-2 rounded-full px-4 sm:px-5 py-2.5 text-xs sm:text-sm font-bold shadow-cyan-glow"
+          >
+            <i data-lucide="youtube" class="h-4 w-4 stroke-[2.4]"></i>
+            <span>Подписаться</span>
+          </a>
+
+          <button
+            id="mobileMenuBtn"
+            type="button"
+            aria-label="Открыть меню"
+            aria-expanded="false"
+            aria-controls="mobileMenu"
+            class="md:hidden inline-flex h-10 w-10 items-center justify-center rounded-xl border border-cyanBright/20 bg-surface/80 text-slate-200 transition hover:border-cyanBright/50 hover:text-cyanBright"
+          >
+            <i id="menuIconOpen" data-lucide="menu" class="h-5 w-5"></i>
+            <i id="menuIconClose" data-lucide="x" class="hidden h-5 w-5"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Выпадающее мобильное меню -->
+    <div
+      id="mobileMenu"
+      class="hidden md:hidden border-t border-cyanBright/15 bg-void/95 backdrop-blur-2xl"
+    >
+      <div class="mx-auto max-w-6xl px-4 py-5 space-y-2">
+        <a href="#about" class="mobile-nav-link flex items-center justify-between rounded-xl px-4 py-3 text-base font-medium text-slate-200 transition hover:bg-cyanBright/10 hover:text-cyanBright">
+          <span>О канале</span>
+          <i data-lucide="chevron-right" class="h-4 w-4 text-cyanBright/70"></i>
+        </a>
+        <a href="#videos" class="mobile-nav-link flex items-center justify-between rounded-xl px-4 py-3 text-base font-medium text-slate-200 transition hover:bg-cyanBright/10 hover:text-cyanBright">
+          <span>Популярные видео</span>
+          <i data-lucide="chevron-right" class="h-4 w-4 text-cyanBright/70"></i>
+        </a>
+        <a href="#trade" class="mobile-nav-link flex items-center justify-between rounded-xl px-4 py-3 text-base font-medium text-slate-200 transition hover:bg-cyanBright/10 hover:text-cyanBright">
+          <span>Trade Chat и Гаранты</span>
+          <i data-lucide="chevron-right" class="h-4 w-4 text-cyanBright/70"></i>
+        </a>
+        <a href="#socials" class="mobile-nav-link flex items-center justify-between rounded-xl px-4 py-3 text-base font-medium text-slate-200 transition hover:bg-cyanBright/10 hover:text-cyanBright">
+          <span>Соцсети</span>
+          <i data-lucide="chevron-right" class="h-4 w-4 text-cyanBright/70"></i>
+        </a>
+        <a href="#manager" class="mobile-nav-link flex items-center justify-between rounded-xl px-4 py-3 text-base font-medium text-slate-200 transition hover:bg-cyanBright/10 hover:text-cyanBright">
+          <span>Сотрудничество</span>
+          <i data-lucide="chevron-right" class="h-4 w-4 text-cyanBright/70"></i>
+        </a>
+        <div class="pt-2">
+          <a
+            href="https://www.youtube.com/@ponichh"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-cyan flex w-full items-center justify-center gap-2 rounded-xl px-5 py-3 text-sm font-bold"
+          >
+            <i data-lucide="youtube" class="h-4 w-4"></i>
+            <span>Перейти на @ponichh</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =====================================================================
+         2. ПЕРВЫЙ ЭКРАН (HERO) — ТЕМАТИКА CAR DEALERSHIP TYCOON
+         ===================================================================== -->
+    <section class="relative pt-28 pb-16 sm:pt-36 sm:pb-24 lg:pt-40 lg:pb-28">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+          <!-- Левая колонка: Заголовок, описание, CTA -->
+          <div class="lg:col-span-7 space-y-6">
+            <div class="inline-flex items-center gap-2 rounded-full border border-cyanBright/30 bg-aqua/10 px-3.5 py-1.5 text-xs sm:text-sm font-medium text-cyan-200">
+              <span class="relative flex h-2 w-2">
+                <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-cyanBright opacity-75"></span>
+                <span class="relative inline-flex h-2 w-2 rounded-full bg-cyanBright"></span>
+              </span>
+              <span>Roblox • Car Dealership Tycoon</span>
+            </div>
+
+            <h1 class="font-display text-3xl sm:text-5xl lg:text-[50px] font-extrabold leading-[1.12] tracking-tight text-white">
+              Всё про <span class="text-gradient">Car Dealership Tycoon</span> на одном канале
+            </h1>
+
+            <p class="max-w-xl text-base sm:text-lg leading-relaxed text-slate-400">
+              Добро пожаловать к <strong class="text-white font-semibold">Ponich</strong>! Разбираем редкие лимитки, проверяем мифы и айсберги КДТ, первыми обозреваем свежие обновления, ивенты и рабочие способы фарма в Roblox Car Dealership Tycoon.
+            </p>
+
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-2">
+              <a
+                href="https://www.youtube.com/@ponichh"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-cyan inline-flex items-center justify-center gap-2.5 rounded-2xl px-7 py-4 text-sm sm:text-base font-bold shadow-cyan-glow"
+              >
+                <i data-lucide="play-circle" class="h-5 w-5 stroke-[2.3]"></i>
+                <span>Смотреть на YouTube</span>
+              </a>
+
+              <a
+                href="#trade"
+                class="glass-card inline-flex items-center justify-center gap-2.5 rounded-2xl px-7 py-4 text-sm sm:text-base font-semibold text-cyan-100 transition hover:border-cyanBright/55 hover:bg-aqua/10"
+              >
+                <i data-lucide="repeat" class="h-5 w-5 text-cyanBright"></i>
+                <span>Trade Chat @CdtTrades</span>
+              </a>
+            </div>
+
+            <!-- Быстрые акценты -->
+            <div class="flex flex-wrap items-center gap-x-6 gap-y-2 pt-3 text-xs sm:text-sm text-slate-400">
+              <span class="inline-flex items-center gap-1.5">
+                <i data-lucide="gauge" class="h-4 w-4 text-cyanBright"></i>
+                Редкие лимитки и тачки
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <i data-lucide="search-check" class="h-4 w-4 text-tealGlow"></i>
+                Мифы, факты и айсберги
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <i data-lucide="shield-check" class="h-4 w-4 text-aqua"></i>
+                Честный трейд с гарантами
+              </span>
+            </div>
+          </div>
+
+          <!-- Правая колонка: Карточка канала @ponichh с баннером сверху и аватаркой поверх -->
+          <div class="lg:col-span-5">
+            <div class="relative">
+              <!-- Бирюзовый ореол за карточкой -->
+              <div class="pointer-events-none absolute -inset-1.5 rounded-[30px] bg-gradient-to-br from-cyanBright/35 via-tealGlow/25 to-transparent blur-2xl opacity-75" aria-hidden="true"></div>
+
+              <div class="glass-card relative overflow-hidden rounded-3xl shadow-glass">
+                <!-- Фирменная шапка (баннер) канала сверху карточки -->
+                <div class="relative h-36 sm:h-40 w-full overflow-hidden bg-surfaceLight">
+                  <img
+                    src="https://i.imgur.com/iqUFoM9.png"
+                    referrerpolicy="no-referrer"
+                    alt="Баннер YouTube-канала Ponich — Car Dealership Tycoon"
+                    class="h-full w-full object-cover"
+                  />
+                  <div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/35 to-transparent"></div>
+
+                  <!-- Бейдж и копирование хендла поверх баннера -->
+                  <div class="absolute top-3.5 inset-x-4 flex items-center justify-between gap-2">
+                    <span class="inline-flex items-center gap-1.5 rounded-full bg-void/75 backdrop-blur-md border border-cyanBright/30 px-3 py-1 text-[11px] font-semibold text-cyan-200">
+                      <i data-lucide="radio" class="h-3.5 w-3.5 text-cyanBright"></i>
+                      <span>YouTube • КДТ</span>
+                    </span>
+                    <button
+                      id="copyHandleBtn"
+                      type="button"
+                      class="inline-flex items-center gap-1.5 rounded-full bg-void/75 backdrop-blur-md border border-white/15 px-3 py-1 text-[11px] font-semibold text-slate-200 transition hover:border-cyanBright/60 hover:text-cyanBright"
+                      title="Скопировать ссылку на канал"
+                    >
+                      <i data-lucide="copy" class="h-3 w-3"></i>
+                      <span>@ponichh</span>
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Контент карточки канала под баннером -->
+                <div class="px-6 pb-6 pt-0 sm:px-7 sm:pb-7">
+                  <!-- Аватарка канала поверх границы баннера (как на YouTube) -->
+                  <div class="relative -mt-12 mb-4 flex items-end justify-between gap-4">
+                    <div class="relative shrink-0">
+                      <div class="absolute -inset-1 rounded-full bg-gradient-to-tr from-aqua via-cyanBright to-tealGlow blur-[2px] opacity-95"></div>
+                      <img
+                        src="https://i.imgur.com/RlvbjV1.png"
+                        referrerpolicy="no-referrer"
+                        alt="Аватарка канала Ponich"
+                        class="relative h-22 w-22 sm:h-24 sm:w-24 rounded-full object-cover border-[3px] border-surface bg-void"
+                      />
+                      <span
+                        class="absolute bottom-1 right-1 flex h-6 w-6 items-center justify-center rounded-full bg-cyanBright ring-2 ring-surface"
+                        title="Официальный канал Ponich"
+                      >
+                        <i data-lucide="check" class="h-3.5 w-3.5 text-void stroke-[3]"></i>
+                      </span>
+                    </div>
+
+                    <a
+                      href="https://www.youtube.com/@ponichh"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="mb-1 inline-flex items-center gap-1.5 rounded-full border border-cyanBright/35 bg-cyanBright/10 px-3.5 py-1.5 text-xs font-semibold text-cyanBright transition hover:bg-cyanBright hover:text-void"
+                    >
+                      <span>Открыть канал</span>
+                      <i data-lucide="arrow-up-right" class="h-3.5 w-3.5"></i>
+                    </a>
+                  </div>
+
+                  <div>
+                    <h2 class="font-display text-xl sm:text-2xl font-extrabold text-white">PONICH</h2>
+                    <p class="text-sm font-medium text-cyanBright">youtube.com/@ponichh</p>
+                    <p class="mt-1.5 text-xs sm:text-sm text-slate-400 leading-snug">
+                      Car Dealership Tycoon • Лимитки • Мифы • Ивенты и Фарм
+                    </p>
+                  </div>
+
+                  <!-- Мини-статистика комьюнити -->
+                  <div class="mt-5 grid grid-cols-3 gap-2.5">
+                    <div class="rounded-2xl bg-void/70 border border-cyanBright/15 p-3 text-center">
+                      <div class="font-display text-sm sm:text-base font-bold text-cyanBright">КДТ</div>
+                      <div class="mt-0.5 text-[11px] text-slate-400">100% фокус</div>
+                    </div>
+                    <div class="rounded-2xl bg-void/70 border border-cyanBright/15 p-3 text-center">
+                      <div class="font-display text-sm sm:text-base font-bold text-white">1 200+</div>
+                      <div class="mt-0.5 text-[11px] text-slate-400">В Trade Chat</div>
+                    </div>
+                    <div class="rounded-2xl bg-void/70 border border-cyanBright/15 p-3 text-center">
+                      <div class="font-display text-sm sm:text-base font-bold text-tealGlow">9K+</div>
+                      <div class="mt-0.5 text-[11px] text-slate-400">В TikTok</div>
+                    </div>
+                  </div>
+
+                  <!-- Быстрый запуск главного ролика -->
+                  <div class="mt-5 flex items-center justify-between gap-3 rounded-2xl bg-gradient-to-r from-aqua/15 via-tealGlow/10 to-transparent border border-cyanBright/20 p-3.5">
+                    <div class="min-w-0">
+                      <p class="text-[11px] font-bold uppercase tracking-wider text-cyanBright">Рекомендуем глянуть</p>
+                      <p class="text-sm font-medium text-white truncate">10 мифов в Car Dealership Tycoon</p>
+                    </div>
+                    <button
+                      id="heroWatchBtn"
+                      type="button"
+                      class="shrink-0 inline-flex h-11 w-11 items-center justify-center rounded-xl bg-cyanBright text-void shadow-cyan-glow transition hover:scale-105 hover:bg-cyan-300"
+                      aria-label="Смотреть популярное видео"
+                    >
+                      <i data-lucide="play" class="h-5 w-5 fill-void translate-x-0.5"></i>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         3. О КАНАЛЕ: ФИШКИ КДТ + 3D-РЕНДЕР ПЕРСОНАЖА PONICH
+         ===================================================================== -->
+    <section id="about" class="py-16 sm:py-24 scroll-mt-20">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-10 sm:mb-14">
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-cyanBright">О канале</span>
+          <h2 class="mt-2 font-display text-2xl sm:text-4xl font-extrabold text-white">
+            Почему игроки КДТ смотрят Ponich
+          </h2>
+          <p class="mt-3 text-sm sm:text-base text-slate-400">
+            Никакого случайного контента — только Car Dealership Tycoon, проверенная инфа по обновам, редкие тачки и секреты игры.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+          <!-- 3D-рендер персонажа Ponich с бирюзовой подсветкой -->
+          <div class="lg:col-span-4 relative">
+            <div class="glass-card relative h-full min-h-[340px] overflow-hidden rounded-3xl p-6 flex flex-col justify-between">
+              <div class="pointer-events-none absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 h-64 w-64 rounded-full bg-cyanBright/30 blur-[85px]" aria-hidden="true"></div>
+
+              <div class="relative z-10 flex items-center justify-between">
+                <span class="inline-flex items-center gap-1.5 rounded-full border border-cyanBright/30 bg-void/70 px-3 py-1 text-xs font-semibold text-cyanBright">
+                  <i data-lucide="gamepad-2" class="h-3.5 w-3.5"></i>
+                  <span>PNK_ponich</span>
+                </span>
+                <span class="text-xs font-medium text-slate-400">Roblox Avatar</span>
+              </div>
+
+              <div class="relative z-10 my-4 flex flex-1 items-center justify-center">
+                <img
+                  src="https://i.imgur.com/y4Dc9lC.png"
+                  referrerpolicy="no-referrer"
+                  alt="3D-рендер персонажа Ponich (PNK_ponich) в Roblox"
+                  class="max-h-72 w-auto object-contain drop-shadow-[0_14px_34px_rgba(34,211,238,0.45)] transition duration-500 hover:scale-105"
+                />
+              </div>
+
+              <div class="relative z-10 pt-3 border-t border-cyanBright/15 flex items-center justify-between text-xs">
+                <span class="text-slate-400">Официальный персонаж</span>
+                <a
+                  href="https://www.roblox.com/search/users?keyword=PNK_ponich"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-1 font-semibold text-cyanBright hover:text-white transition"
+                >
+                  <span>Профиль Roblox</span>
+                  <i data-lucide="arrow-up-right" class="h-3.5 w-3.5"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3 карточки преимуществ по Car Dealership Tycoon -->
+          <div class="lg:col-span-8 grid grid-cols-1 md:grid-cols-3 gap-5">
+            <!-- Фишка 1 -->
+            <article class="glass-card glass-card-hover rounded-3xl p-6 flex flex-col justify-between">
+              <div>
+                <div class="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-aqua/15 border border-cyanBright/30 text-cyanBright">
+                  <i data-lucide="car" class="h-6 w-6"></i>
+                </div>
+                <h3 class="font-display text-base sm:text-lg font-bold text-white">Тачки и редкие лимитки</h3>
+                <p class="mt-3 text-sm leading-relaxed text-slate-400">
+                  Честные обзоры легендарных и лимитированных машин, тесты скорости, ценность на рынке и советы, что брать в гараж прямо сейчас.
+                </p>
+              </div>
+              <div class="mt-6 pt-4 border-t border-cyanBright/10 flex items-center gap-2 text-xs font-medium text-cyan-300">
+                <i data-lucide="trophy" class="h-4 w-4 text-cyanBright"></i>
+                <span>Топовый гараж в КДТ</span>
+              </div>
+            </article>
+
+            <!-- Фишка 2 -->
+            <article class="glass-card glass-card-hover rounded-3xl p-6 flex flex-col justify-between">
+              <div>
+                <div class="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-tealGlow/15 border border-tealGlow/35 text-tealGlow">
+                  <i data-lucide="sparkles" class="h-6 w-6"></i>
+                </div>
+                <h3 class="font-display text-base sm:text-lg font-bold text-white">Мифы, факты и айсберги</h3>
+                <p class="mt-3 text-sm leading-relaxed text-slate-400">
+                  Проверяю самые безумные легенды Car Dealership Tycoon, раскапываю старые карты, секретные ивенты и скрытые пасхалки разработчиков.
+                </p>
+              </div>
+              <div class="mt-6 pt-4 border-t border-cyanBright/10 flex items-center gap-2 text-xs font-medium text-teal-300">
+                <i data-lucide="compass" class="h-4 w-4 text-tealGlow"></i>
+                <span>Секреты старого и нового КДТ</span>
+              </div>
+            </article>
+
+            <!-- Фишка 3 -->
+            <article class="glass-card glass-card-hover rounded-3xl p-6 flex flex-col justify-between">
+              <div>
+                <div class="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-cyanBright/15 border border-cyanBright/30 text-cyanBright">
+                  <i data-lucide="coins" class="h-6 w-6"></i>
+                </div>
+                <h3 class="font-display text-base sm:text-lg font-bold text-white">Обновления, ивенты и фарм</h3>
+                <p class="mt-3 text-sm leading-relaxed text-slate-400">
+                  Оперативные разборы свежих апдейтов, быстрые гайды по прохождению ивентов и проверенные способы фарма денег и токенов.
+                </p>
+              </div>
+              <div class="mt-6 pt-4 border-t border-cyanBright/10 flex items-center gap-2 text-xs font-medium text-cyan-200">
+                <i data-lucide="trending-up" class="h-4 w-4 text-aqua"></i>
+                <span>Максимум профита в игре</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         4. ПОПУЛЯРНЫЕ ВИДЕО (4 РЕАЛЬНЫХ РОЛИКА С МОДАЛЬНЫМ ПЛЕЕРОМ)
+         ===================================================================== -->
+    <section id="videos" class="py-16 sm:py-24 scroll-mt-20">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+          <div class="max-w-xl">
+            <span class="text-xs font-bold uppercase tracking-[0.2em] text-cyanBright">Топ канала</span>
+            <h2 class="mt-2 font-display text-2xl sm:text-4xl font-extrabold text-white">
+              Популярные видео
+            </h2>
+            <p class="mt-3 text-sm sm:text-base text-slate-400">
+              Четыре знаковых ролика по Car Dealership Tycoon — кликай по любой карточке, чтобы запустить видео прямо на сайте.
+            </p>
+          </div>
+
+          <a
+            href="https://www.youtube.com/@ponichh/videos"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="glass-card inline-flex items-center gap-2 self-start md:self-auto rounded-full px-5 py-2.5 text-xs sm:text-sm font-semibold text-cyan-100 transition hover:border-cyanBright/60 hover:bg-aqua/10"
+          >
+            <span>Все ролики на YouTube</span>
+            <i data-lucide="arrow-up-right" class="h-4 w-4 text-cyanBright"></i>
+          </a>
+        </div>
+
+        <!-- Сетка 2x2 для 4 реальных роликов -->
+        <div id="videoGrid" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         5. ВЫДЕЛЕННЫЙ БЛОК: TRADE CHAT И ГАРАНТЫ CAR DEALERSHIP TYCOON
+         ===================================================================== -->
+    <section id="trade" class="py-16 sm:py-24 scroll-mt-20">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div class="relative overflow-hidden rounded-[32px] border border-cyanBright/30 bg-gradient-to-br from-aqua/[0.12] via-surface/95 to-tealGlow/[0.1] p-6 sm:p-10 lg:p-12 shadow-glass">
+          <!-- Неоновые бирюзовые свечения -->
+          <div class="pointer-events-none absolute -top-28 -right-24 h-80 w-80 rounded-full bg-cyanBright/25 blur-[110px]" aria-hidden="true"></div>
+          <div class="pointer-events-none absolute -bottom-28 -left-24 h-80 w-80 rounded-full bg-tealGlow/20 blur-[110px]" aria-hidden="true"></div>
+
+          <div class="relative space-y-8">
+            <!-- Заголовок блока -->
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+              <div class="max-w-2xl space-y-3">
+                <span class="inline-flex items-center gap-2 rounded-full border border-cyanBright/35 bg-cyanBright/10 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-cyanBright">
+                  <i data-lucide="shield-check" class="h-3.5 w-3.5"></i>
+                  <span>Официальная экосистема трейдов КДТ</span>
+                </span>
+                <h2 class="font-display text-2xl sm:text-4xl font-extrabold leading-tight text-white">
+                  Trade Chat и Гаранты <span class="text-gradient">Car Dealership Tycoon</span>
+                </h2>
+                <p class="text-sm sm:text-base leading-relaxed text-slate-300">
+                  Ищешь редкую лимитку, хочешь выгодно обменять тачки или токены и не нарваться на скам? В официальном комьюнити Ponich'a собрано более <strong class="text-white">1 200 активных трейдеров</strong> и проверенные гаранты для полностью безопасных сделок.
+                </p>
+              </div>
+
+              <!-- Кнопки быстрого перехода -->
+              <div class="flex flex-col sm:flex-row gap-3 shrink-0">
+                <a
+                  href="https://t.me/CdtTrades"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-cyan inline-flex items-center justify-center gap-2 rounded-2xl px-6 py-3.5 text-sm font-bold shadow-cyan-glow"
+                >
+                  <i data-lucide="repeat" class="h-4 w-4 stroke-[2.3]"></i>
+                  <span>Залететь в Trade Chat</span>
+                </a>
+                <a
+                  href="https://t.me/CdtGarants"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="glass-card inline-flex items-center justify-center gap-2 rounded-2xl px-6 py-3.5 text-sm font-semibold text-cyan-100 border-cyanBright/35 transition hover:border-cyanBright hover:bg-cyanBright/15"
+                >
+                  <i data-lucide="shield" class="h-4 w-4 text-cyanBright"></i>
+                  <span>Группа с гарантами</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Двухколоночный парный блок с фирменными картинками -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+              <!-- Карточка 1: Trade Chat (@CdtTrades) -->
+              <div class="glass-card glass-card-hover overflow-hidden rounded-3xl flex flex-col">
+                <div class="relative aspect-video overflow-hidden bg-void">
+                  <img
+                    src="https://i.imgur.com/CNrrYOP.png"
+                    referrerpolicy="no-referrer"
+                    alt="Trade Chat Car Dealership Tycoon — @CdtTrades"
+                    class="h-full w-full object-cover"
+                  />
+                  <div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent"></div>
+                  <span class="absolute top-3.5 left-3.5 inline-flex items-center gap-1.5 rounded-full bg-void/80 backdrop-blur-md border border-cyanBright/35 px-3 py-1 text-xs font-bold text-cyanBright">
+                    <i data-lucide="users" class="h-3.5 w-3.5"></i>
+                    <span>1 200+ участников</span>
+                  </span>
+                </div>
+
+                <div class="p-6 flex-1 flex flex-col justify-between space-y-5">
+                  <div>
+                    <div class="flex items-center justify-between gap-2">
+                      <h3 class="font-display text-lg sm:text-xl font-bold text-white">Trade Chat</h3>
+                      <span class="text-xs font-semibold text-cyanBright">@CdtTrades</span>
+                    </div>
+                    <p class="mt-2.5 text-sm leading-relaxed text-slate-400">
+                      Живая торговая площадка по Car Dealership Tycoon: быстрый поиск редких лимиток, выгодные обмены тачками и токенами, актуальные цены и строгие правила против скамеров.
+                    </p>
+                  </div>
+
+                  <div class="flex flex-wrap gap-2 text-xs text-cyan-200">
+                    <span class="rounded-full bg-aqua/10 border border-cyanBright/20 px-3 py-1">Редкие лимитки</span>
+                    <span class="rounded-full bg-aqua/10 border border-cyanBright/20 px-3 py-1">Обмен токенами</span>
+                    <span class="rounded-full bg-aqua/10 border border-cyanBright/20 px-3 py-1">Анти-скам правила</span>
+                  </div>
+
+                  <a
+                    href="https://t.me/CdtTrades"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn-cyan inline-flex w-full items-center justify-center gap-2 rounded-xl px-5 py-3 text-sm font-bold"
+                  >
+                    <span>Залететь в Trade Chat</span>
+                    <i data-lucide="arrow-up-right" class="h-4 w-4"></i>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Карточка 2: Проверенные Гаранты (@CdtGarants) -->
+              <div class="glass-card glass-card-hover overflow-hidden rounded-3xl flex flex-col">
+                <div class="relative aspect-video overflow-hidden bg-void">
+                  <img
+                    src="https://i.imgur.com/ze4Scqi.png"
+                    referrerpolicy="no-referrer"
+                    alt="Официальные гаранты Car Dealership Tycoon — @CdtGarants"
+                    class="h-full w-full object-cover"
+                  />
+                  <div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent"></div>
+                  <span class="absolute top-3.5 left-3.5 inline-flex items-center gap-1.5 rounded-full bg-void/80 backdrop-blur-md border border-tealGlow/40 px-3 py-1 text-xs font-bold text-teal-300">
+                    <i data-lucide="shield-check" class="h-3.5 w-3.5"></i>
+                    <span>Проверено Ponich</span>
+                  </span>
+                </div>
+
+                <div class="p-6 flex-1 flex flex-col justify-between space-y-5">
+                  <div>
+                    <div class="flex items-center justify-between gap-2">
+                      <h3 class="font-display text-lg sm:text-xl font-bold text-white">Официальные гаранты</h3>
+                      <span class="text-xs font-semibold text-tealGlow">@CdtGarants</span>
+                    </div>
+                    <p class="mt-2.5 text-sm leading-relaxed text-slate-400">
+                      Проводи крупные обмены и сделки на редкие тачки без нервов. Официальные гаранты контролируют каждый этап сделки и полностью защищают от обмана.
+                    </p>
+                  </div>
+
+                  <div class="flex flex-wrap gap-2 text-xs text-teal-200">
+                    <span class="rounded-full bg-tealGlow/10 border border-tealGlow/25 px-3 py-1">Безопасные сделки</span>
+                    <span class="rounded-full bg-tealGlow/10 border border-tealGlow/25 px-3 py-1">Контроль обмена</span>
+                    <span class="rounded-full bg-tealGlow/10 border border-tealGlow/25 px-3 py-1">100% защита</span>
+                  </div>
+
+                  <a
+                    href="https://t.me/CdtGarants"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="glass-card inline-flex w-full items-center justify-center gap-2 rounded-xl border-tealGlow/40 bg-tealGlow/15 px-5 py-3 text-sm font-bold text-teal-100 transition hover:bg-tealGlow hover:text-void"
+                  >
+                    <span>Группа с гарантами</span>
+                    <i data-lucide="arrow-up-right" class="h-4 w-4"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         6. АКТУАЛЬНЫЕ СОЦСЕТИ И ССЫЛКИ КОМЬЮНИТИ (РОВНАЯ СЕТКА ИЗ 4 КАРТОЧЕК)
+         ===================================================================== -->
+    <section id="socials" class="py-16 sm:py-24 scroll-mt-20">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-10 sm:mb-14">
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-cyanBright">Комьюнити</span>
+          <h2 class="mt-2 font-display text-2xl sm:text-4xl font-extrabold text-white">
+            Все соцсети и аккаунты
+          </h2>
+          <p class="mt-3 text-sm sm:text-base text-slate-400">
+            Подписывайся на площадки Ponich'a, чтобы первыми узнавать о новых роликах, ивентах в КДТ и общаться в чате.
+          </p>
+        </div>
+
+        <!-- Ровная сетка 2x2 из 4 карточек -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 sm:gap-6">
+          <!-- 1. YouTube -->
+          <article class="glass-card glass-card-hover relative overflow-hidden rounded-3xl p-6 sm:p-7 flex flex-col justify-between">
+            <div class="pointer-events-none absolute -right-10 -top-10 h-36 w-36 rounded-full bg-aqua/20 blur-3xl" aria-hidden="true"></div>
+            <div class="relative">
+              <div class="flex items-start justify-between gap-4">
+                <div class="inline-flex h-13 w-13 items-center justify-center rounded-2xl bg-gradient-to-br from-cyanBright to-aqua text-void shadow-cyan-glow p-3">
+                  <i data-lucide="youtube" class="h-6 w-6 stroke-[2.3]"></i>
+                </div>
+                <span class="rounded-full border border-cyanBright/30 bg-cyanBright/10 px-3 py-1 text-xs font-semibold text-cyanBright">
+                  Основной канал
+                </span>
+              </div>
+              <h3 class="mt-5 font-display text-lg sm:text-xl font-bold text-white">YouTube — @ponichh</h3>
+              <p class="mt-2 text-sm leading-relaxed text-slate-400">
+                Главный канал по Car Dealership Tycoon в Roblox: разрушение мифов, айсберги, легендарные тачки, обзоры обновлений и гайды по фарму.
+              </p>
+            </div>
+            <div class="relative mt-6 pt-4 border-t border-cyanBright/15">
+              <a
+                href="https://www.youtube.com/@ponichh"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 text-sm font-bold text-cyanBright hover:text-white transition"
+              >
+                <span>Перейти на YouTube</span>
+                <i data-lucide="arrow-up-right" class="h-4 w-4"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- 2. Telegram-канал «Жизнь Ponich'a» + чат @chatponich -->
+          <article class="glass-card glass-card-hover relative overflow-hidden rounded-3xl p-6 sm:p-7 flex flex-col justify-between">
+            <div class="pointer-events-none absolute -right-10 -top-10 h-36 w-36 rounded-full bg-tealGlow/20 blur-3xl" aria-hidden="true"></div>
+            <div class="relative">
+              <div class="flex items-start justify-between gap-4">
+                <div class="inline-flex h-13 w-13 items-center justify-center rounded-2xl bg-gradient-to-br from-tealGlow to-aqua text-void shadow-teal-glow p-3">
+                  <i data-lucide="send" class="h-6 w-6 stroke-[2.3]"></i>
+                </div>
+                <span class="rounded-full border border-tealGlow/30 bg-tealGlow/10 px-3 py-1 text-xs font-semibold text-teal-300">
+                  Telegram
+                </span>
+              </div>
+              <h3 class="mt-5 font-display text-lg sm:text-xl font-bold text-white">«Жизнь Ponich'a»</h3>
+              <p class="mt-2 text-sm leading-relaxed text-slate-400">
+                Лайв-контент, закулисье, свежие анонсы роликов и живое общение в официальном чате подписчиков <span class="text-cyan-200 font-medium">@chatponich</span>.
+              </p>
+            </div>
+            <!-- ЗАМЕНИТЕ ссылку канала ниже, если у «Жизнь Ponich'a» другой username -->
+            <div class="relative mt-6 pt-4 border-t border-cyanBright/15 flex flex-wrap items-center gap-3">
+              <a
+                href="https://t.me/ponichh"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-1.5 rounded-xl bg-cyanBright/15 border border-cyanBright/35 px-4 py-2 text-xs sm:text-sm font-bold text-cyanBright transition hover:bg-cyanBright hover:text-void"
+              >
+                <span>Telegram-канал</span>
+                <i data-lucide="arrow-up-right" class="h-3.5 w-3.5"></i>
+              </a>
+              <a
+                href="https://t.me/chatponich"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-1.5 rounded-xl bg-white/[0.04] border border-white/15 px-4 py-2 text-xs sm:text-sm font-semibold text-slate-200 transition hover:border-tealGlow/60 hover:text-teal-300"
+              >
+                <i data-lucide="message-circle" class="h-3.5 w-3.5 text-tealGlow"></i>
+                <span>Чат @chatponich</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 3. TikTok (@ponichroblox) -->
+          <article class="glass-card glass-card-hover relative overflow-hidden rounded-3xl p-6 sm:p-7 flex flex-col justify-between">
+            <div class="pointer-events-none absolute -right-10 -top-10 h-36 w-36 rounded-full bg-cyanBright/20 blur-3xl" aria-hidden="true"></div>
+            <div class="relative">
+              <div class="flex items-start justify-between gap-4">
+                <div class="inline-flex h-13 w-13 items-center justify-center rounded-2xl bg-gradient-to-br from-cyanBright to-tealGlow text-void shadow-cyan-glow p-3">
+                  <i data-lucide="music-2" class="h-6 w-6 stroke-[2.3]"></i>
+                </div>
+                <span class="rounded-full border border-cyanBright/30 bg-cyanBright/10 px-3 py-1 text-xs font-semibold text-cyanBright">
+                  9K+ подписчиков
+                </span>
+              </div>
+              <h3 class="mt-5 font-display text-lg sm:text-xl font-bold text-white">TikTok — @ponichroblox</h3>
+              <p class="mt-2 text-sm leading-relaxed text-slate-400">
+                Короткие динамичные ролики, быстрые гайды, сливы и горячие новости по Car Dealership Tycoon в формате до 60 секунд.
+              </p>
+            </div>
+            <div class="relative mt-6 pt-4 border-t border-cyanBright/15">
+              <a
+                href="https://www.tiktok.com/@ponichroblox"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 text-sm font-bold text-cyanBright hover:text-white transition"
+              >
+                <span>Смотреть @ponichroblox</span>
+                <i data-lucide="arrow-up-right" class="h-4 w-4"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- 4. Профиль в Roblox (PNK_ponich) + Roblox-группа -->
+          <article class="glass-card glass-card-hover relative overflow-hidden rounded-3xl p-6 sm:p-7 flex flex-col justify-between">
+            <div class="pointer-events-none absolute -right-10 -top-10 h-36 w-36 rounded-full bg-aqua/20 blur-3xl" aria-hidden="true"></div>
+            <div class="relative">
+              <div class="flex items-start justify-between gap-4">
+                <div class="inline-flex h-13 w-13 items-center justify-center rounded-2xl bg-gradient-to-br from-aqua to-tealGlow text-void shadow-teal-glow p-3">
+                  <i data-lucide="box" class="h-6 w-6 stroke-[2.3]"></i>
+                </div>
+                <span class="rounded-full border border-aqua/35 bg-aqua/10 px-3 py-1 text-xs font-semibold text-cyan-200">
+                  Roblox
+                </span>
+              </div>
+              <h3 class="mt-5 font-display text-lg sm:text-xl font-bold text-white">Профиль Roblox — PNK_ponich</h3>
+              <p class="mt-2 text-sm leading-relaxed text-slate-400">
+                Официальный игровой аккаунт Ponich в Roblox и фан-группа для совместных заездов, ивентов и встреч в Car Dealership Tycoon.
+              </p>
+            </div>
+            <!-- ЗАМЕНИТЕ ссылки ниже на точные URL вашего профиля и Roblox-группы (с ID) -->
+            <div class="relative mt-6 pt-4 border-t border-cyanBright/15 flex flex-wrap items-center gap-3">
+              <a
+                href="https://www.roblox.com/search/users?keyword=PNK_ponich"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-1.5 rounded-xl bg-cyanBright/15 border border-cyanBright/35 px-4 py-2 text-xs sm:text-sm font-bold text-cyanBright transition hover:bg-cyanBright hover:text-void"
+              >
+                <span>Профиль PNK_ponich</span>
+                <i data-lucide="arrow-up-right" class="h-3.5 w-3.5"></i>
+              </a>
+              <a
+                href="https://www.roblox.com/communities"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-1.5 rounded-xl bg-white/[0.04] border border-white/15 px-4 py-2 text-xs sm:text-sm font-semibold text-slate-200 transition hover:border-cyanBright/60 hover:text-cyanBright"
+              >
+                <i data-lucide="users" class="h-3.5 w-3.5 text-cyanBright"></i>
+                <span>Roblox-группа Ponich'a</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         7. КОМПАКТНАЯ ПЛАШКА СВЯЗИ С МЕНЕДЖЕРОМ В TELEGRAM (@ponichmanager)
+         ===================================================================== -->
+    <section id="manager" class="py-10 sm:py-16 scroll-mt-20">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div class="glass-card relative overflow-hidden rounded-3xl border-cyanBright/30 p-6 sm:p-8 lg:p-10">
+          <div class="pointer-events-none absolute -right-16 -top-16 h-56 w-56 rounded-full bg-cyanBright/20 blur-[90px]" aria-hidden="true"></div>
+          <div class="pointer-events-none absolute -left-16 -bottom-16 h-56 w-56 rounded-full bg-tealGlow/15 blur-[90px]" aria-hidden="true"></div>
+
+          <div class="relative flex flex-col md:flex-row md:items-center justify-between gap-6">
+            <div class="space-y-2 max-w-2xl">
+              <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.18em] text-cyanBright">
+                <i data-lucide="briefcase" class="h-3.5 w-3.5"></i>
+                <span>Реклама и сотрудничество</span>
+              </span>
+              <h2 class="font-display text-xl sm:text-3xl font-extrabold text-white">
+                Есть предложение по интеграции или коллабу?
+              </h2>
+              <p class="text-sm sm:text-base text-slate-400">
+                По всем вопросам рекламы, спецпроектов и партнёрства пиши напрямую менеджеру в Telegram — ответим максимально быстро.
+              </p>
+            </div>
+
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 shrink-0">
+              <a
+                href="https://t.me/ponichmanager"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-cyan inline-flex items-center justify-center gap-2.5 rounded-2xl px-7 py-4 text-sm sm:text-base font-bold shadow-cyan-glow"
+              >
+                <i data-lucide="send" class="h-5 w-5 stroke-[2.3]"></i>
+                <span>Написать @ponichmanager</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       ПОДВАЛ (FOOTER)
+       ===================================================================== -->
+  <footer class="border-t border-cyanBright/15 bg-void/90 py-10 mt-6">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col lg:flex-row items-center justify-between gap-6">
+        <!-- Логотип и копирайт -->
+        <div class="flex items-center gap-3">
+          <span class="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-cyanBright to-tealGlow">
+            <i data-lucide="car-front" class="h-4.5 w-4.5 text-void stroke-[2.4]"></i>
+          </span>
+          <div>
+            <span class="font-display text-sm font-extrabold text-white">PONICH<span class="text-cyanBright">.</span></span>
+            <p class="text-xs text-slate-500">© 2026 Ponich (@ponichh) • Car Dealership Tycoon</p>
+          </div>
+        </div>
+
+        <!-- Актуальные ссылки в подвале -->
+        <nav class="flex flex-wrap items-center justify-center gap-2 sm:gap-2.5" aria-label="Ссылки в подвале">
+          <a href="https://www.youtube.com/@ponichh" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-xl border border-cyanBright/15 bg-surface/80 px-3.5 py-2 text-xs font-semibold text-slate-300 transition hover:border-cyanBright/60 hover:text-cyanBright">
+            <i data-lucide="youtube" class="h-3.5 w-3.5"></i>
+            <span>YouTube</span>
+          </a>
+          <a href="https://t.me/ponichh" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-xl border border-cyanBright/15 bg-surface/80 px-3.5 py-2 text-xs font-semibold text-slate-300 transition hover:border-cyanBright/60 hover:text-cyanBright">
+            <i data-lucide="send" class="h-3.5 w-3.5"></i>
+            <span>Telegram</span>
+          </a>
+          <a href="https://t.me/CdtTrades" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-xl border border-cyanBright/15 bg-surface/80 px-3.5 py-2 text-xs font-semibold text-slate-300 transition hover:border-cyanBright/60 hover:text-cyanBright">
+            <i data-lucide="repeat" class="h-3.5 w-3.5"></i>
+            <span>Trade Chat</span>
+          </a>
+          <a href="https://t.me/CdtGarants" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-xl border border-cyanBright/15 bg-surface/80 px-3.5 py-2 text-xs font-semibold text-slate-300 transition hover:border-tealGlow/60 hover:text-teal-300">
+            <i data-lucide="shield-check" class="h-3.5 w-3.5"></i>
+            <span>Гаранты</span>
+          </a>
+          <a href="https://www.tiktok.com/@ponichroblox" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-xl border border-cyanBright/15 bg-surface/80 px-3.5 py-2 text-xs font-semibold text-slate-300 transition hover:border-cyanBright/60 hover:text-cyanBright">
+            <i data-lucide="music-2" class="h-3.5 w-3.5"></i>
+            <span>TikTok</span>
+          </a>
+          <a href="https://www.roblox.com/search/users?keyword=PNK_ponich" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-xl border border-cyanBright/15 bg-surface/80 px-3.5 py-2 text-xs font-semibold text-slate-300 transition hover:border-cyanBright/60 hover:text-cyanBright">
+            <i data-lucide="box" class="h-3.5 w-3.5"></i>
+            <span>Roblox</span>
+          </a>
+        </nav>
+
+        <a href="#top" class="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-400 transition hover:text-cyanBright">
+          <span>Наверх</span>
+          <i data-lucide="arrow-up" class="h-3.5 w-3.5"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       МОДАЛЬНЫЙ ВИДЕОПЛЕЕР YOUTUBE
+       ===================================================================== -->
+  <div
+    id="videoModal"
+    class="fixed inset-0 z-[100] hidden items-center justify-center p-4 sm:p-6 bg-black/85 backdrop-blur-md"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modalTitle"
+  >
+    <div id="videoModalBackdrop" class="absolute inset-0"></div>
+
+    <div class="relative z-10 w-full max-w-4xl overflow-hidden rounded-3xl border border-cyanBright/30 bg-surface shadow-2xl">
+      <!-- Верхняя панель модалки -->
+      <div class="flex items-center justify-between gap-4 border-b border-cyanBright/15 px-5 py-4">
+        <div class="flex items-center gap-2.5 min-w-0">
+          <span id="modalBadge" class="shrink-0 rounded-full bg-aqua/15 border border-cyanBright/35 px-2.5 py-0.5 text-xs font-semibold text-cyanBright">
+            КДТ
+          </span>
+          <h3 id="modalTitle" class="font-display text-xs sm:text-sm font-bold text-white truncate">
+            Название видео
+          </h3>
+        </div>
+        <button
+          id="closeModalBtn"
+          type="button"
+          aria-label="Закрыть плеер"
+          class="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-cyanBright/20 bg-void/70 text-slate-300 transition hover:bg-cyanBright hover:border-cyanBright hover:text-void"
+        >
+          <i data-lucide="x" class="h-5 w-5"></i>
+        </button>
+      </div>
+
+      <!-- Контейнер 16:9 под встроенный YouTube iframe -->
+      <div id="modalPlayerContainer" class="relative aspect-video w-full bg-black"></div>
+
+      <!-- Нижняя панель плеера -->
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 px-5 py-4 bg-void/60">
+        <div class="space-y-1 min-w-0">
+          <p id="modalDescription" class="text-xs sm:text-sm text-slate-300"></p>
+          <p class="text-xs text-slate-500">Car Dealership Tycoon • Канал Ponich (@ponichh)</p>
+        </div>
+        <a
+          id="modalYoutubeLink"
+          href="https://www.youtube.com/@ponichh"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-cyan shrink-0 inline-flex items-center justify-center gap-2 rounded-xl px-5 py-2.5 text-xs sm:text-sm font-bold"
+        >
+          <i data-lucide="youtube" class="h-4 w-4"></i>
+          <span>Открыть на YouTube</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       УВЕДОМЛЕНИЕ (TOAST) ПРИ КОПИРОВАНИИ ССЫЛКИ
+       ===================================================================== -->
+  <div
+    id="toast"
+    role="status"
+    aria-live="polite"
+    class="pointer-events-none fixed bottom-5 right-5 z-[110] flex max-w-sm items-start gap-3 rounded-2xl border border-cyanBright/35 bg-surface/95 px-4 py-3.5 text-sm text-white shadow-2xl backdrop-blur-xl opacity-0 translate-y-4 transition-all duration-300"
+  >
+    <span class="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-cyanBright/20 text-cyanBright">
+      <i data-lucide="check-circle-2" class="h-4 w-4"></i>
+    </span>
+    <div>
+      <p id="toastTitle" class="font-semibold text-white">Готово!</p>
+      <p id="toastDesc" class="mt-0.5 text-xs text-slate-400"></p>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       СКРИПТ ПРИЛОЖЕНИЯ
+       ===================================================================== -->
+  <script>
+    /* =======================================================================
+       4 РЕАЛЬНЫХ ПОПУЛЯРНЫХ РОЛИКА КАНАЛА PONICH (@ponichh)
+       ======================================================================= */
+    const VIDEOS = [
+      {
+        id: 'vid-1',
+        videoId: 'X8bML2D6wsc',
+        youtubeUrl: 'https://www.youtube.com/watch?v=X8bML2D6wsc',
+        thumbnail: 'https://i.imgur.com/KGPtNpU.jpeg',
+        title: 'Я РАЗРУШИЛ 10 МИФОВ В CAR DEALERSHIP TYCOON! СЕКРЕТНЫЙ ПОКУПАТЕЛЬ? ROBLOX CAR DEALERSHIP TYCOON',
+        description: 'Проверяем 10 самых обсуждаемых мифов и теорий игроков в Car Dealership Tycoon — что правда, а что выдумка?',
+        badge: 'Мифы КДТ',
+      },
+      {
+        id: 'vid-2',
+        videoId: 'FuhM7nA4DgY',
+        youtubeUrl: 'https://www.youtube.com/watch?v=FuhM7nA4DgY',
+        thumbnail: 'https://i.imgur.com/9Axlide.jpeg',
+        title: 'ЭТО САМЫЕ ЛЕГЕНДАРНЫЕ МАШИНЫ В CAR DEALERSHIP TYCOON! 7 МАШИН! ROBLOX CAR DEALERSHIP TYCOON',
+        description: 'Семь культовых и самых редких тачек в истории КДТ, о которых мечтает каждый коллекционер.',
+        badge: 'Легендарные тачки',
+      },
+      {
+        id: 'vid-3',
+        videoId: 'kTGBWcc7n2E',
+        youtubeUrl: 'https://www.youtube.com/watch?v=kTGBWcc7n2E',
+        thumbnail: 'https://i.imgur.com/w0aS0j8.jpeg',
+        title: '50 ФАКТОВ О CAR DEALERSHIP TYCOON! СЕКРЕТНЫЙ ИВЕНТ? СТАРАЯ КАРТА? ROBLOX CAR DEALERSHIP TYCOON',
+        description: 'Полсотни неожиданных фактов про старую карту, секретные ивенты и историю развития игры.',
+        badge: '50 фактов',
+      },
+      {
+        id: 'vid-4',
+        videoId: 'QoceSg2AJvU',
+        youtubeUrl: 'https://www.youtube.com/watch?v=QoceSg2AJvU',
+        thumbnail: 'https://i.imgur.com/xpl3idM.jpeg',
+        title: 'АЙСБЕРГ ПО CAR DEALERSHIP TYCOON! ФАКТЫ, ЗАГАДКИ, И МИФЫ ИГРЫ! ROBLOX CAR DEALERSHIP TYCOON',
+        description: 'Погружаемся на самую глубину айсберга Car Dealership Tycoon: от известных пасхалок до тёмных загадок.',
+        badge: 'Айсберг КДТ',
+      },
+    ];
+
+    let toastTimer = null;
+
+    function refreshIcons() {
+      if (window.lucide && typeof window.lucide.createIcons === 'function') {
+        window.lucide.createIcons();
+      }
+    }
+
+    function showToast(title, desc) {
+      const toast = document.getElementById('toast');
+      const toastTitle = document.getElementById('toastTitle');
+      const toastDesc = document.getElementById('toastDesc');
+      if (!toast) return;
+
+      toastTitle.textContent = title;
+      toastDesc.textContent = desc;
+
+      toast.classList.remove('opacity-0', 'translate-y-4', 'pointer-events-none');
+      toast.classList.add('opacity-100', 'translate-y-0');
+
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('opacity-0', 'translate-y-4', 'pointer-events-none');
+        toast.classList.remove('opacity-100', 'translate-y-0');
+      }, 3600);
+    }
+
+    function copyText(text, successTitle, successDesc) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => {
+          showToast(successTitle, successDesc);
+        }).catch(() => fallbackCopy(text, successTitle, successDesc));
+      } else {
+        fallbackCopy(text, successTitle, successDesc);
+      }
+    }
+
+    function fallbackCopy(text, successTitle, successDesc) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast(successTitle, successDesc);
+      } catch (err) {
+        showToast('Скопируйте вручную', text);
+      }
+      document.body.removeChild(ta);
+    }
+
+    function renderVideos() {
+      const grid = document.getElementById('videoGrid');
+      if (!grid) return;
+
+      grid.innerHTML = VIDEOS.map((video) => `
+        <article
+          data-video-id="${video.id}"
+          class="video-card group glass-card glass-card-hover cursor-pointer overflow-hidden rounded-3xl flex flex-col"
+          tabindex="0"
+          role="button"
+          aria-label="Смотреть видео: ${video.title}"
+        >
+          <div class="relative aspect-video overflow-hidden bg-void">
+            <img
+              src="${video.thumbnail}"
+              referrerpolicy="no-referrer"
+              alt="${video.title}"
+              loading="lazy"
+              class="video-thumb h-full w-full object-cover transition duration-500 group-hover:scale-105"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-void/90 via-void/20 to-transparent"></div>
+
+            <!-- Бейдж темы -->
+            <span class="absolute top-3.5 left-3.5 rounded-full bg-void/80 backdrop-blur-md border border-cyanBright/35 px-3 py-1 text-[11px] font-bold text-cyanBright">
+              ${video.badge}
+            </span>
+
+            <!-- Кнопка Play по центру -->
+            <div class="absolute inset-0 flex items-center justify-center">
+              <span class="flex h-15 w-15 items-center justify-center rounded-full bg-cyanBright/95 text-void shadow-cyan-glow backdrop-blur-sm transition duration-300 group-hover:scale-110 group-hover:bg-cyan-300 p-4">
+                <i data-lucide="play" class="h-6 w-6 fill-void translate-x-0.5"></i>
+              </span>
+            </div>
+          </div>
+
+          <div class="flex flex-1 flex-col justify-between p-5 sm:p-6">
+            <div>
+              <h3 class="font-display text-sm sm:text-base font-bold leading-snug text-white transition group-hover:text-cyanBright">
+                ${video.title}
+              </h3>
+              <p class="mt-2.5 text-xs sm:text-sm leading-relaxed text-slate-400">
+                ${video.description}
+              </p>
+            </div>
+
+            <div class="mt-5 pt-4 border-t border-cyanBright/15 flex items-center justify-between text-xs">
+              <span class="inline-flex items-center gap-1.5 text-slate-300 font-medium">
+                <i data-lucide="youtube" class="h-4 w-4 text-cyanBright"></i>
+                <span>YouTube • @ponichh</span>
+              </span>
+              <span class="inline-flex items-center gap-1 font-bold text-cyanBright group-hover:text-white transition">
+                <span>Смотреть плеер</span>
+                <i data-lucide="play-circle" class="h-4 w-4"></i>
+              </span>
+            </div>
+          </div>
+        </article>
+      `).join('');
+
+      refreshIcons();
+    }
+
+    function openVideoModal(video) {
+      const modal = document.getElementById('videoModal');
+      const container = document.getElementById('modalPlayerContainer');
+      const titleEl = document.getElementById('modalTitle');
+      const badgeEl = document.getElementById('modalBadge');
+      const descEl = document.getElementById('modalDescription');
+      const linkEl = document.getElementById('modalYoutubeLink');
+
+      if (!modal || !container) return;
+
+      titleEl.textContent = video.title;
+      badgeEl.textContent = video.badge;
+      descEl.textContent = video.description;
+      linkEl.href = video.youtubeUrl;
+
+      container.innerHTML = `
+        <iframe
+          class="h-full w-full"
+          src="https://www.youtube.com/embed/${encodeURIComponent(video.videoId)}?autoplay=1&rel=0"
+          title="${video.title}"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen
+        ></iframe>
+      `;
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeVideoModal() {
+      const modal = document.getElementById('videoModal');
+      const container = document.getElementById('modalPlayerContainer');
+      if (!modal) return;
+
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      if (container) container.innerHTML = '';
+      document.body.style.overflow = '';
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      refreshIcons();
+      renderVideos();
+
+      // Эффект стекла для фиксированной шапки при скролле
+      const navbar = document.getElementById('navbar');
+      const handleScroll = () => {
+        if (window.scrollY > 24) {
+          navbar.classList.add('bg-void/85', 'backdrop-blur-xl', 'border-cyanBright/15');
+          navbar.classList.remove('border-transparent');
+        } else {
+          navbar.classList.remove('bg-void/85', 'backdrop-blur-xl', 'border-cyanBright/15');
+          navbar.classList.add('border-transparent');
+        }
+      };
+      window.addEventListener('scroll', handleScroll, { passive: true });
+      handleScroll();
+
+      // Мобильное бургер-меню
+      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      const mobileMenu = document.getElementById('mobileMenu');
+      const menuIconOpen = document.getElementById('menuIconOpen');
+      const menuIconClose = document.getElementById('menuIconClose');
+
+      function setMobileMenu(open) {
+        mobileMenu.classList.toggle('hidden', !open);
+        menuIconOpen.classList.toggle('hidden', open);
+        menuIconClose.classList.toggle('hidden', !open);
+        mobileMenuBtn.setAttribute('aria-expanded', String(open));
+      }
+
+      mobileMenuBtn.addEventListener('click', () => {
+        setMobileMenu(mobileMenu.classList.contains('hidden'));
+      });
+
+      document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+        link.addEventListener('click', () => setMobileMenu(false));
+      });
+
+      // Копирование ссылки на канал
+      document.getElementById('copyHandleBtn').addEventListener('click', () => {
+        copyText(
+          'https://www.youtube.com/@ponichh',
+          'Ссылка скопирована',
+          'https://www.youtube.com/@ponichh уже в буфере обмена.'
+        );
+      });
+
+      // Быстрый запуск первого ролика из карточки Hero
+      document.getElementById('heroWatchBtn').addEventListener('click', () => {
+        if (VIDEOS.length > 0) openVideoModal(VIDEOS[0]);
+      });
+
+      // Делегирование клика и Enter по видеокарточкам
+      const videoGrid = document.getElementById('videoGrid');
+      const handleVideoActivate = (card) => {
+        const vidId = card.getAttribute('data-video-id');
+        const found = VIDEOS.find((v) => v.id === vidId);
+        if (found) openVideoModal(found);
+      };
+
+      videoGrid.addEventListener('click', (e) => {
+        const card = e.target.closest('.video-card');
+        if (card) handleVideoActivate(card);
+      });
+
+      videoGrid.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          const card = e.target.closest('.video-card');
+          if (card) {
+            e.preventDefault();
+            handleVideoActivate(card);
+          }
+        }
+      });
+
+      // Закрытие модального плеера
+      document.getElementById('closeModalBtn').addEventListener('click', closeVideoModal);
+      document.getElementById('videoModalBackdrop').addEventListener('click', closeVideoModal);
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') closeVideoModal();
+      });
+    });
+  </script>
+</body>
+</html>
